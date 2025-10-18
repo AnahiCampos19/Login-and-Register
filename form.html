@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login y Registro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Contenedor para alternar entre Login y Registro -->
+        <div class="toggle-container">
+            <button id="login-toggle" class="toggle-button active">Login</button>
+            <button id="register-toggle" class="toggle-button">Registro</button>
+        </div>
+
+        <!-- Formulario de Login -->
+        <form id="login-form" class="form">
+            <h2>Iniciar Sesión</h2>
+            <label for="login-email">Email:</label>
+            <input type="email" id="login-email" name="email">
+            <span id="error-login-email" class="error-message"></span>
+
+            <label for="login-password">Contraseña:</label>
+            <input type="password" id="login-password" name="password">
+            <span id="error-login-password" class="error-message"></span>
+
+            <button type="submit" id="login-submit">Iniciar Sesión</button>
+        </form>
+
+        <!-- Formulario de Registro -->
+        <form id="register-form" class="form hidden">
+            <h2>Crear Cuenta</h2>
+            <label for="register-name">Nombre:</label>
+            <input type="text" id="register-name" name="name">
+            <span id="error-register-name" class="error-message"></span>
+
+            <label for="register-email">Email:</label>
+            <input type="email" id="register-email" name="email">
+            <span id="error-register-email" class="error-message"></span>
+
+            <label for="register-password">Contraseña:</label>
+            <input type="password" id="register-password" name="password">
+            <span id="error-register-password" class="error-message"></span>
+
+            <button type="submit" id="register-submit">Registrarse</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
